@@ -1,0 +1,13 @@
+{application, openapi_test, [
+    {description, "Minimal Nova app for testing rebar3 nova openapi"},
+    {vsn, "0.1.0"},
+    {registered, []},
+    {mod, {openapi_test_app, []}},
+    {applications, [
+        kernel,
+        stdlib,
+        nova
+    ]},
+    {env, []},
+    {modules, []}
+]}.
