@@ -12,4 +12,3 @@ jobs:
     with:
       enable-eunit: false
       enable-fmt: false
-      enable-audit: true
