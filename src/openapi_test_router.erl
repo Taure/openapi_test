@@ -16,7 +16,12 @@ routes(Environment) ->
         {"/posts", fun openapi_test_posts_controller:list/1, #{methods => [get]}},
         {"/posts", fun openapi_test_posts_controller:create/1, #{methods => [post]}},
         {"/posts/:id", fun openapi_test_posts_controller:show/1, #{methods => [get]}},
-        {"/posts/:id/comments", fun openapi_test_posts_controller:comments/1, #{methods => [get]}}
+        {"/posts/:id/comments", fun openapi_test_posts_controller:comments/1, #{methods => [get]}},
+        {"/pets", fun openapi_test_pet_controller:list/1, #{methods => [get]}},
+        {"/pets", fun openapi_test_pet_controller:create/1, #{methods => [post]}},
+        {"/pets/:id", fun openapi_test_pet_controller:show/1, #{methods => [get]}},
+        {"/pets/:id", fun openapi_test_pet_controller:update/1, #{methods => [put]}},
+        {"/pets/:id", fun openapi_test_pet_controller:delete/1, #{methods => [delete]}}
     ],
     DevRoutes = case Environment of
         dev ->
